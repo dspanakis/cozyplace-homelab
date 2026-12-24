@@ -34,6 +34,7 @@ The primary workhorse — runs most of the infrastructure.
 |---------|---------|
 | Onetimesecret | Secure, self-destructing secret sharing |
 | Hugo | Static site hosting |
+| Haben | Bookkeeping |
 | *More planned* | Cluster is ready for additional workloads |
 
 ### Proxmox PVE-02 (Beelinq EQR6)
@@ -77,6 +78,9 @@ Lightweight services that don't need heavy compute.
 - **it-tools** — A handy web-based developer toolbox.
 - **Shlink** — Short URL service, self-hosted.
 - **Onetimesecret** — Share secrets securely with auto-expiring links.
+
+### Finance
+- **Haben** — Self-hosted, open-source bookkeeping.
 
 ### Web
 - **Hugo** — Static site generator, served from the Kubernetes cluster.
